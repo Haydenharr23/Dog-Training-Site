@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Canine Compass Dog Training</title>
+    <meta name="viewport" content="width=1280">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="site-wrapper"></div>
+
+    <header class="site-header">
+        <div class="header-inner container">
+            <h1 class="logo">Canine Compass Training Co.</h1>
+            <nav class="nav-bar">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-btn">About</a></li>
+                    <li><a href="#programs" class="nav-btn">Programs</a></li>
+                    <li><a href="#game" class="nav-btn">Game</a></li>
+                    <li><a href="#contact" class="nav-btn">Contact</a></li>
+                </ul>
+            </nav>
+            <button id="darkModeToggle" class="header-mode-toggle" aria-label="Toggle light/dark mode">
+                <span class="icon-sun" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                </span>
+                <span class="icon-moon" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Confident Dogs. Calm Homes.</h2>
+                <p>Professional dog training focused on obedience, trust, and habits that last.</p>
+                <a href="#programs" class="cta-button">View Training Programs</a>
+            </div>
+        </section>
+
+        <div class="container">
+            <section id="about">
+                <div class="about-content">
+                    <img src="images/pexels-cottonbro-6568478.jpg" alt="Trainer working with a dog during a session at Canine Compass" class="about-photo">
+                    <div class="about-text-wrap">
+                        <h2>About Us</h2>
+                        <div class="about-text">
+                            <p>Canine Compass is a dog training studio that offers focused, personalized instruction for families and their dogs. We keep class sizes small so each dog and owner receives direct attention and a training plan that fits their schedule and goals.</p>
+                            <p>Our approach is based on positive reinforcement and clear communication. We work with puppies and adult dogs alike, and we emphasize owner education so that progress continues at home between sessions.</p>
+                            <p>We were founded by trainers who wanted to move beyond one-size-fits-all group classes. You can expect small groups, honest feedback, and clear next steps every time you leave a session.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="programs">
+                <h2>Training Programs</h2>
+
+                <div class="program-controls">
+                    <button data-program="0">Puppy Foundations</button>
+                    <button data-program="1">Intermediate Obedience</button>
+                    <button data-program="2">Advanced Confidence</button>
+                </div>
+
+                <div class="program-display">
+                    <img id="programImage" src="images/puppytrain.jpg" alt="Puppy Foundations program">
+                    <h3 id="programTitle" class="program-title">Puppy Foundations</h3>
+                    <div class="program-info">
+                        <p id="programDescription">
+                            Basic obedience, leash skills, socialization, and structure training for young dogs.
+                        </p>
+                        <ul id="programHighlights" class="program-highlights"></ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="game">
+                <h2>Which Dog Is the Best Boy?</h2>
+                <p>Choose a number between 1 and 10 to guess which dog is the best boy.</p>
+                <div class="breed-list">
+                    <ol>
+                        <li> – Labrador Retriever</li>
+                        <li> – Golden Retriever</li>
+                        <li> – German Shepherd</li>
+                        <li> – French Bulldog</li>
+                        <li> – Poodle</li>
+                        <li> – Rottweiler</li>
+                        <li> – Dachshund</li>
+                        <li> – Siberian Husky</li>
+                        <li> – Border Collie</li>
+                        <li> – Shiba Inu</li>
+                    </ol>
+                </div>
+
+                <div class="game-controls">
+                    <input type="number" id="guessInput" min="1" max="10">
+                    <button id="guessButton">Reveal the Best Boy</button>
+                </div>
+
+                <div id="gameResult"></div>
+
+                <div class="best-boy-display">
+                    <img id="bestBoyImage" src="" alt="" class="best-boy-image-hidden">
+                    <h3 id="bestBoyName"></h3>
+                </div>
+            </section>
+
+            <section id="contact">
+                <h2>Contact Us</h2>
+
+                <form id="contactForm" novalidate>
+                    <label>Full Name
+                        <input type="text" id="fullName">
+                        <span class="error" id="nameError"></span>
+                    </label>
+
+                    <label>Email
+                        <input type="email" id="email">
+                        <span class="error" id="emailError"></span>
+                    </label>
+
+                    <label>Phone
+                        <input type="tel" id="phone">
+                        <span class="error" id="phoneError"></span>
+                    </label>
+
+                    <fieldset>
+                        <legend>Preferred Contact Method</legend>
+                        <label><input type="radio" name="contactMethod" value="email"> Email</label>
+                        <label><input type="radio" name="contactMethod" value="phone"> Phone</label>
+                        <span class="error" id="methodError"></span>
+                    </fieldset>
+
+                    <label>Comments
+                        <textarea id="comments"></textarea>
+                        <span class="error" id="commentsError"></span>
+                    </label>
+
+                    <button type="submit">Submit</button>
+                </form>
+
+                <div id="formSuccess"></div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>&copy; 2026 Canine Compass Training Co.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
